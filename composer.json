@@ -11,6 +11,7 @@
         }
     ],
     "license": "GPL-2.0-or-later",
+    "homepage": "https://www.hightech.aashro.com/",
     "require": {
         "typo3/cms-core": "^14.3",
         "typo3/cms-indexed-search": "^14.3",
@@ -33,7 +34,14 @@
         "typo3/cms": {
             "cms-package-dir": "{$vendor-dir}/typo3/cms",
             "web-dir": ".Build/public",
-            "extension-key": "at_hightech"
+            "extension-key": "at_hightech",
+            "version": "2.0.2",
+            "Package": {
+                "providesPackages": {
+                    "friendsoftypo3/content-blocks": "",
+                    "georgringer/news": ""
+                }
+            }
         }
     }
 }
